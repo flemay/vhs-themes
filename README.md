@@ -1,10 +1,12 @@
+
+
 # VHS Themes
 
 **VHS Themes** builds and hosts a gallery showcasing hundreds of themes from [charmbracelet/vhs](https://github.com/charmbracelet/vhs).
 
 ## Themes
 
-Visit the branch [themes](../themes/) for viewing the complete list.
+Visit the branch [themes](https://github.com/flemay/vhs-themes/tree/themes) for viewing the complete list.
 
 | | |
 |:--:|:--:|
